@@ -1,8 +1,7 @@
-@"
 streamlit
 numpy
 pandas
 plotly
 scipy
 openpyxl
-"@ | Set-Content requirements.txt
+matplotlib
